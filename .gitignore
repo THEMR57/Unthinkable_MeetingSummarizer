@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+*.wav
+.DS_Store
+.secrets.toml
+.env
